@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Use currency, book, and map tools in the Global Student Toolkit.">
+    <title>Global Student Toolkit | Explore</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="/">Global Student Toolkit</a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="/about.html">About</a>
+            <a class="active" href="/explore.html">Explore</a>
+        </nav>
+    </header>
+
+    <main class="page-main">
+        <section class="page-intro">
+            <p class="eyebrow">Student tools</p>
+            <h1>Explore the toolkit</h1>
+            <p>Use the tools below. Successful searches and map selections can be saved to your activity history.</p>
+        </section>
+
+        <section class="panel" id="currency">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Tool 01</p>
+                    <h2>Currency converter</h2>
+                </div>
+                <span class="tag">Frankfurter API</span>
+            </div>
+            <form id="currencyForm" class="form-grid">
+                <label>Amount
+                    <input type="number" id="amount" min="0.01" step="0.01" value="100" required>
+                </label>
+                <label>From
+                    <select id="fromCurrency" required><option value="">Loading currencies...</option></select>
+                </label>
+                <label>To
+                    <select id="toCurrency" required><option value="">Loading currencies...</option></select>
+                </label>
+                <button class="button button-primary" type="submit">Convert</button>
+            </form>
+            <p id="currencyStatus" class="status-text" aria-live="polite"></p>
+            <div id="conversionResult" class="result-box" hidden></div>
+            <div class="chart-wrap">
+                <h3>Recent exchange-rate trend</h3>
+                <canvas id="currencyChart" aria-label="Historical exchange rate line chart"></canvas>
+            </div>
+        </section>
+
+        <section class="panel" id="books">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Tool 02</p>
+                    <h2>Book discovery</h2>
+                </div>
+                <span class="tag">Open Library</span>
+            </div>
+            <form id="bookForm" class="inline-form">
+                <label class="grow">Book title
+                    <input type="text" id="bookTitle" minlength="2" maxlength="100" placeholder="Try The Great Gatsby" required>
+                </label>
+                <button class="button button-primary" type="submit">Search books</button>
+            </form>
+            <p id="bookStatus" class="status-text" aria-live="polite"></p>
+            <div id="bookResults" class="book-results"></div>
+        </section>
+
+        <section class="panel" id="locations">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Tool 03</p>
+                    <h2>Location explorer</h2>
+                </div>
+                <span class="tag">Leaflet + OpenStreetMap</span>
+            </div>
+            <p>Click anywhere on the map to select a location and save its coordinates to your history.</p>
+            <div id="locationMap" class="map"></div>
+            <p id="mapCoordinates" class="status-text" aria-live="polite">No location selected yet.</p>
+        </section>
+
+        <section class="panel history-panel">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Saved in Supabase</p>
+                    <h2>Recent activity</h2>
+                </div>
+                <button class="button button-secondary" id="refreshHistory" type="button">Refresh history</button>
+            </div>
+            <p id="exploreHistoryStatus" class="status-text">Loading saved activity...</p>
+            <div id="exploreHistoryList" class="history-list"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Global Student Toolkit · INST377 Group Project</p>
+        <p>Currency data: <a href="https://frankfurter.dev/" target="_blank" rel="noopener">Frankfurter</a> · Book data: <a href="https://openlibrary.org/" target="_blank" rel="noopener">Open Library</a> · Map data: <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="/js/explore.js"></script>
+</body>
+</html>

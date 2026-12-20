@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A student toolkit for currency conversion, book discovery, and location exploration.">
+    <title>Global Student Toolkit | Home</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="/">Global Student Toolkit</a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a class="active" href="/">Home</a>
+            <a href="/about.html">About</a>
+            <a href="/explore.html">Explore</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="eyebrow">A practical toolkit for students</p>
+            <h1>Explore more. Learn more. Go further.</h1>
+            <p class="hero-copy">Convert currencies, discover books, and explore places with a collection of simple tools in one student-friendly website.</p>
+            <a class="button button-primary" href="/explore.html">Explore the tools</a>
+        </section>
+
+        <section class="feature-grid" aria-label="Website features">
+            <article class="feature-card">
+                <div class="feature-icon">01</div>
+                <h2>Currency Converter</h2>
+                <p>Convert an amount between supported currencies and view a recent exchange-rate trend.</p>
+                <a href="/explore.html#currency">Convert currency</a>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon">02</div>
+                <h2>Book Discovery</h2>
+                <p>Search the Open Library catalog by title and review matching books and authors.</p>
+                <a href="/explore.html#books">Find a book</a>
+            </article>
+            <article class="feature-card">
+                <div class="feature-icon">03</div>
+                <h2>Location Explorer</h2>
+                <p>Use an interactive map to explore places and save selected coordinates to your activity history.</p>
+                <a href="/explore.html#locations">Open the map</a>
+            </article>
+        </section>
+
+        <section class="panel history-panel">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Your workspace</p>
+                    <h2>Recent activity</h2>
+                </div>
+                <a href="/explore.html">Open tools</a>
+            </div>
+            <p id="historyStatus" class="status-text">Loading saved activity...</p>
+            <div id="historyList" class="history-list"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Global Student Toolkit · INST377 Group Project</p>
+        <p>Exchange rates: <a href="https://frankfurter.dev/" target="_blank" rel="noopener">Frankfurter</a> · Books: <a href="https://openlibrary.org/" target="_blank" rel="noopener">Open Library</a></p>
+    </footer>
+    <script src="/js/home.js"></script>
+</body>
+</html>

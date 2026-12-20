@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about the Global Student Toolkit project.">
+    <title>Global Student Toolkit | About</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="brand" href="/">Global Student Toolkit</a>
+        <nav class="main-nav" aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a class="active" href="/about.html">About</a>
+            <a href="/explore.html">Explore</a>
+        </nav>
+    </header>
+
+    <main class="page-main">
+        <section class="page-intro">
+            <p class="eyebrow">About the project</p>
+            <h1>Useful information, in one place.</h1>
+            <p>Global Student Toolkit is a browser-based application designed to make a few common research and planning tasks easier for students.</p>
+        </section>
+
+        <section class="panel">
+            <h2>Our goal</h2>
+            <p>Students often move between multiple websites to check exchange rates, look for books, or explore unfamiliar places. This project brings these activities into one responsive application and demonstrates how a frontend can communicate with a Node.js backend and external data providers.</p>
+        </section>
+
+        <section class="feature-grid two-column">
+            <article class="feature-card">
+                <h2>Who is it for?</h2>
+                <p>The primary audience is college students who need quick access to basic currency information, book search, and geographic exploration for schoolwork, travel planning, or general learning.</p>
+            </article>
+            <article class="feature-card">
+                <h2>How it works</h2>
+                <p>The browser sends Fetch API requests to our Express backend. The backend retrieves external data and reads or writes saved activity in Supabase. Private database credentials stay on the server.</p>
+            </article>
+        </section>
+
+        <section class="panel">
+            <h2>Technology</h2>
+            <div class="tech-list">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Node.js</span><span>Express</span><span>Supabase</span><span>Fetch API</span><span>Chart.js</span><span>Leaflet</span>
+            </div>
+            <p class="muted">Chart.js visualizes historical exchange rates. Leaflet provides an interactive map. Frankfurter supplies currency data, and Open Library supplies book search results.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Global Student Toolkit · INST377 Group Project</p>
+        <p><a href="/">Home</a> · <a href="/explore.html">Explore the tools</a></p>
+    </footer>
+</body>
+</html>
